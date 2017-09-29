@@ -16,8 +16,8 @@ These are the remaining EOL EarthCollab tasks for FY17
 
 Based on our best estimates as of 9/29/17, here is a table with the number of hours required for the remaining tasks:
 
-|Task Name|Daniels hours|Stott hours|Chang hours|Snyder hours|Allison hours|
-|---------|-------------|-----------|-----------|------------|-------------|
+|Issue/Task Name|Daniels hours|Stott hours|Chang hours|Snyder hours|Allison hours|
+|---------------|-------------|-----------|-----------|------------|-------------|
 |[#1 SPARQL endpoint](https://github.com/NCAR/2014-EarthCube-BuildingBlocks-EnablingCollaboration-14402930/issues/1)|0|5|5|0|0|
 |[#2 GCMD keywords](https://github.com/NCAR/2014-EarthCube-BuildingBlocks-EnablingCollaboration-14402930/issues/2)|0|3|6|0|3|
 |[#3 ORCIDs](https://github.com/NCAR/2014-EarthCube-BuildingBlocks-EnablingCollaboration-14402930/issues/3)|2|0|0|0|0|
