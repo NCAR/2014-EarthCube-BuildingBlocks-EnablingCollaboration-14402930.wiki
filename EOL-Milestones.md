@@ -13,3 +13,18 @@ These are the remaining EOL EarthCollab tasks for FY17
 * Match publications to ontologies (can be difficult due to versions, term mismatches, etc.), determining which fields go into which parts of the schema
 * Create a SPARQL endpoint for our VIVO instance to test cross queries
 * Look into advertising our VIVO capabilities to the science community
+
+Based on our best estimates as of 9/29/17, here is a table with the number of hours required for the remaining tasks:
+
+|Task Name|Daniels hours|Stott hours|Chang hours|Snyder hours|Allison hours|
+|[#1 SPARQL endpoint](https://github.com/NCAR/2014-EarthCube-BuildingBlocks-EnablingCollaboration-14402930/issues/1)]|0|5|5|0|0|
+|[#2 GCMD keywords](https://github.com/NCAR/2014-EarthCube-BuildingBlocks-EnablingCollaboration-14402930/issues/2)|0|3|6|0|3|
+|[#3 ORCIDs](https://github.com/NCAR/2014-EarthCube-BuildingBlocks-EnablingCollaboration-14402930/issues/3)|2|0|0|0|0|
+|[#5 Install latest VIVO](https://github.com/NCAR/2014-EarthCube-BuildingBlocks-EnablingCollaboration-14402930/issues/5)|0|40|60|0|0|
+|[#9 Match pubs to Ontologies](https://github.com/NCAR/2014-EarthCube-BuildingBlocks-EnablingCollaboration-14402930/issues/9)|0|3|6|0|3|
+|[#10 Ingest Michaeleen's data](https://github.com/NCAR/2014-EarthCube-BuildingBlocks-EnablingCollaboration-14402930/issues/10)|0|0|3|0|0|
+|[#11 Import Orgs](https://github.com/NCAR/2014-EarthCube-BuildingBlocks-EnablingCollaboration-14402930/issues/11)|0|0|0|0|0|
+|[#12 Fix errors in ontologies](https://github.com/NCAR/2014-EarthCube-BuildingBlocks-EnablingCollaboration-14402930/issues/12)|0|0|0|0|2|
+|[#22 Usability testing](https://github.com/NCAR/2014-EarthCube-BuildingBlocks-EnablingCollaboration-14402930/issues/22)|0|10|0|80|0|
+|Project Management/Meetings|44|33|11|33|11|
+|Travel to EarthCollab events|20|40|0|20|0|
