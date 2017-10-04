@@ -31,4 +31,4 @@ Based on our best estimates as of 9/29/17, here is a table with the number of ho
 |Project Management/Meetings*|12|10|3|10|3|
 |Time spent during travel to EarthCollab events|20|40|0|20|0|
 
-* Assumes twice monthly project check-ins and 1 hour EarthCollab All-Hands meetings for 6 months.
+* Assumes twice monthly EOL project check-ins and 1 hour EarthCollab All-Hands meetings for 6 months.
