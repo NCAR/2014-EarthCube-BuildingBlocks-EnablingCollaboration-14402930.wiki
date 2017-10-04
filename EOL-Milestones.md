@@ -29,6 +29,6 @@ Based on our best estimates as of 9/29/17, here is a table with the number of ho
 |[#12 Fix errors in ontologies](https://github.com/NCAR/2014-EarthCube-BuildingBlocks-EnablingCollaboration-14402930/issues/12)|0|0|0|0|2|
 |[#22 Usability testing](https://github.com/NCAR/2014-EarthCube-BuildingBlocks-EnablingCollaboration-14402930/issues/22)|0|10|0|80|0|
 |Project Management/Meetings*|12|10|3|10|3|
-|Travel to EarthCollab events|20|40|0|20|0|
+|Time spent during travel to EarthCollab events|20|40|0|20|0|
 
 * Assumes twice monthly project check-ins and 1 hour EarthCollab All-Hands meetings for 6 months.
