@@ -12,7 +12,7 @@ These are the remaining EOL EarthCollab tasks
 * Ingest Michaeleen’s spreadsheet of publications, ORCIDS/authors, headshots/images and other metadata for Bering Sea Researchers
 * Match publications to ontologies (can be difficult due to versions, term mismatches, etc.), determining which fields go into which parts of the schema
 * Create a SPARQL endpoint for our VIVO instance to test cross queries
-* Work with Erica to conduct usability testing on our EarthCollab instance
+* Work with Erica to conduct usability testing with our EarthCollab instance
 * Look into advertising our VIVO capabilities to the science community
 
 Based on our best estimates as of 9/29/17, here is a table with the number of hours required for the remaining tasks:
