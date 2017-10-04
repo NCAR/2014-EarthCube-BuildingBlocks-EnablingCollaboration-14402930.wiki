@@ -1,4 +1,4 @@
-These are the remaining EOL EarthCollab tasks for FY17
+These are the remaining EOL EarthCollab tasks
 
 * Work with members of the Bering Sea Community to acquire ORCiDs for scientists
 * Schedule a discussion with UNAVCO related to how they mapped their publications data to datasets/ontologies and VIVO
@@ -12,6 +12,7 @@ These are the remaining EOL EarthCollab tasks for FY17
 * Ingest Michaeleen’s spreadsheet of publications, ORCIDS/authors, headshots/images and other metadata for Bering Sea Researchers
 * Match publications to ontologies (can be difficult due to versions, term mismatches, etc.), determining which fields go into which parts of the schema
 * Create a SPARQL endpoint for our VIVO instance to test cross queries
+* Work with Erica to conduct usability testing on our EarthCollab instance
 * Look into advertising our VIVO capabilities to the science community
 
 Based on our best estimates as of 9/29/17, here is a table with the number of hours required for the remaining tasks:
