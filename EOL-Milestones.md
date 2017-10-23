@@ -23,7 +23,7 @@ Based on our best estimates as of 9/29/17, here is a table with the number of ho
 |[#2 GCMD keywords](https://github.com/NCAR/2014-EarthCube-BuildingBlocks-EnablingCollaboration-14402930/issues/2)|0|3|6|0|3|
 |[#3 ORCIDs](https://github.com/NCAR/2014-EarthCube-BuildingBlocks-EnablingCollaboration-14402930/issues/3)|2|0|0|0|0|
 |[#5 Install latest VIVO](https://github.com/NCAR/2014-EarthCube-BuildingBlocks-EnablingCollaboration-14402930/issues/5)|0|40|60|0|0|
-|[#9 Match pubs to Ontologies](https://github.com/NCAR/2014-EarthCube-BuildingBlocks-EnablingCollaboration-14402930/issues/9)|0|3|6|0|3|
+|[#9 Match pubs to Ontologies](https://github.com/NCAR/2014-EarthCube-BuildingBlocks-EnablingCollaboration-14402930/issues/9)|0|0|0|0|0|
 |[#10 Ingest Michaeleen's data](https://github.com/NCAR/2014-EarthCube-BuildingBlocks-EnablingCollaboration-14402930/issues/10)|0|0|3|0|0|
 |[#11 Import Orgs](https://github.com/NCAR/2014-EarthCube-BuildingBlocks-EnablingCollaboration-14402930/issues/11)|0|0|0|0|0|
 |[#12 Fix errors in ontologies](https://github.com/NCAR/2014-EarthCube-BuildingBlocks-EnablingCollaboration-14402930/issues/12)|0|0|0|0|2|
